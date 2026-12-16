@@ -13,24 +13,54 @@ st.set_page_config(
     page_icon="📊",
     layout="wide"
 )
+
+
 st.markdown("""
 <style>
+    /* Main background */
     .stApp {
         background-color: #F4F7FB;
     }
 
-    h1 {
-        color: #172554;
-        font-weight: 800;
+    /* Main headings */
+    h1, h2, h3 {
+        color: #172554 !important;
+        font-weight: 700 !important;
     }
 
-    h2, h3 {
-        color: #1E3A8A;
+    /* Normal text */
+    p, label, .stMarkdown {
+        color: #334155 !important;
     }
 
+    /* Metric cards */
+    [data-testid="stMetric"] {
+        background-color: #FFFFFF;
+        padding: 18px;
+        border-radius: 12px;
+        border: 1px solid #E2E8F0;
+    }
+
+    [data-testid="stMetricLabel"] {
+        color: #475569 !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        color: #172554 !important;
+        font-weight: 700;
+    }
+
+    /* Input labels */
+    .stSelectbox label,
+    .stNumberInput label {
+        color: #172554 !important;
+        font-weight: 600;
+    }
+
+    /* Prediction button */
     div.stButton > button {
         background-color: #2563EB;
-        color: white;
+        color: white !important;
         border-radius: 10px;
         border: none;
         padding: 12px 25px;
@@ -40,19 +70,12 @@ st.markdown("""
 
     div.stButton > button:hover {
         background-color: #1D4ED8;
-        color: white;
+        color: white !important;
     }
+
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown("""
-    <h1 style='text-align: center;'>
-        Customer Churn Analytics
-    </h1>
-    <p style='text-align: center; color: #64748B;'>
-        AI-powered customer retention and churn prediction platform
-    </p>
-""", unsafe_allow_html=True)
 
 st.divider()
 
